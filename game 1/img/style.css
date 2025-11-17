@@ -1,0 +1,24 @@
+#cothe {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+}
+body {
+  margin: 0;
+  background-image: url("map.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#doan {
+  width: 70px;
+  height: 70px;
+  position: absolute;
+  border: none;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100svh;
+}
